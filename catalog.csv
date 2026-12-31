@@ -1,0 +1,6 @@
+id,family,width_mm,height_mm,z_mm,example_wall_mm,z_assumption,public_dimensions
+shelf-150,shelf,150,150,30,4,illustrative,https://bolzuno.com/decorative-shelf-brackets.html
+shelf-200,shelf,200,200,30,4,illustrative,https://bolzuno.com/decorative-shelf-brackets.html
+shelf-250,shelf,250,250,30,4,illustrative,https://bolzuno.com/decorative-shelf-brackets.html
+closet-309,closet,309,248,30,,illustrative,https://bolzuno.com/closet-shelf-rod-bracket.html
+gate-7_9,gate,200.66,200.66,3,,nominal,https://bolzuno.com/wood-gate-hardware-kit.html
